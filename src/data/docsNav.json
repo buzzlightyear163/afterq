@@ -1,0 +1,217 @@
+[
+ [
+  "Getting started",
+  [
+   [
+    "intro",
+    "Introduction",
+    false
+   ],
+   [
+    "architecture",
+    "Architecture",
+    false
+   ],
+   [
+    "quickstart",
+    "Quickstart",
+    false
+   ]
+  ]
+ ],
+ [
+  "Core concepts",
+  [
+   [
+    "threat",
+    "Threat model",
+    false
+   ],
+   [
+    "badge",
+    "The PQ-Safe badge",
+    false
+   ]
+  ]
+ ],
+ [
+  "Launch",
+  [
+   [
+    "curve",
+    "Bonding curve",
+    false
+   ],
+   [
+    "modes",
+    "Launch modes",
+    true
+   ],
+   [
+    "sealed",
+    "Sealed window",
+    false
+   ],
+   [
+    "graduation",
+    "Graduation to CPMM",
+    false
+   ]
+  ]
+ ],
+ [
+  "Security",
+  [
+   [
+    "pqauth",
+    "pq_guard",
+    false
+   ],
+   [
+    "vault",
+    "Vault & passkeys",
+    false
+   ],
+   [
+    "registry",
+    "Migration registry",
+    true
+   ]
+  ]
+ ],
+ [
+  "Cross-chain",
+  [
+   [
+    "bitcoin",
+    "Bitcoin anchoring",
+    false
+   ],
+   [
+    "zcash",
+    "Zcash shield",
+    false
+   ]
+  ]
+ ],
+ [
+  "Data",
+  [
+   [
+    "memo",
+    "Memo format",
+    false
+   ],
+   [
+    "chat",
+    "Chat & DMs",
+    false
+   ],
+   [
+    "notary",
+    "Anchor (notary)",
+    false
+   ]
+  ]
+ ],
+ [
+  "Inscriptions",
+  [
+   [
+    "inscriptions",
+    "Inscriptions",
+    true
+   ],
+   [
+    "ownership",
+    "Ownership & transfers",
+    true
+   ],
+   [
+    "market",
+    "Marketplace",
+    true
+   ],
+   [
+    "insbtc",
+    "Bitcoin-ordered proofs",
+    true
+   ],
+   [
+    "portfolio",
+    "Portfolio",
+    true
+   ]
+  ]
+ ],
+ [
+  "Q-Day",
+  [
+   [
+    "canary",
+    "Quantum canary",
+    false
+   ]
+  ]
+ ],
+ [
+  "Reference",
+  [
+   [
+    "sdk",
+    "SDK",
+    false
+   ],
+   [
+    "instructions",
+    "Program instructions",
+    false
+   ],
+   [
+    "errors",
+    "Errors",
+    false
+   ],
+   [
+    "limits",
+    "Sizes & limits",
+    false
+   ]
+  ]
+ ],
+ [
+  "Resources",
+  [
+   [
+    "security",
+    "Security & trust",
+    false
+   ],
+   [
+    "faq",
+    "FAQ",
+    false
+   ],
+   [
+    "glossary",
+    "Glossary",
+    false
+   ]
+  ]
+ ],
+ [
+  "Legal",
+  [
+   [
+    "terms",
+    "Terms of Service",
+    false
+   ],
+   [
+    "privacy",
+    "Privacy Policy",
+    false
+   ]
+  ]
+ ]
+]

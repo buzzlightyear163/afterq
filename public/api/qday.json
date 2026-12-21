@@ -1,0 +1,15 @@
+{
+  "at": 1797840000000,
+  "note": "Snapshot of the 2015 Bitcoin puzzle bounties (puzzle #n = key in 1..2^n). Used when Bitcoin APIs are unreachable.",
+  "rows": [
+    { "bits": 120, "addr": "17s2b9ksz5y7abUm92cHwG8jEPCzK3dLnT", "sats": 0, "solved": true },
+    { "bits": 125, "addr": "1PXAyUB8ZoH3WD8n5zoAthYjN15yN5CVq5", "sats": 0, "solved": true },
+    { "bits": 130, "addr": "1Fo65aKq8s8iquMt6weF1rku1moWVEd5Ua", "sats": 0, "solved": true },
+    { "bits": 135, "addr": "16RGFo6hjq9ym6Pj7N5H7L1NR1rVPJyw2v", "sats": 0, "solved": true },
+    { "bits": 140, "addr": "1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo", "sats": 1400000000, "solved": false },
+    { "bits": 145, "addr": "19GpszRNUej5yYqxXoLnbZWKew3KdVLkXg", "sats": 1450000000, "solved": false },
+    { "bits": 150, "addr": "1MUJSJYtGPVGkBCTqGspnxyHahpt5Te8jy", "sats": 1500000000, "solved": false },
+    { "bits": 155, "addr": "1AoeP37TmHdFh8uN72fu9AqgtLrUwcv2wJ", "sats": 1550000000, "solved": false },
+    { "bits": 160, "addr": "1NBC8uXJy1GiJ6drkiZa1WuKn51ps7EPTv", "sats": 1600000000, "solved": false }
+  ]
+}
