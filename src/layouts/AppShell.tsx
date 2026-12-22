@@ -1,3 +1,4 @@
+import CaChip from '../components/CaChip';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { BRAND } from '../brand';
@@ -87,6 +88,7 @@ export default function AppShell() {
           <h2 ref={title}>{VIEWS[v]}</h2>
           <div className="abar-r">
             <div className="search" onClick={() => go('decode')}><Icon id="i-search" />Search tokens, txs…<span className="kbd">⌘K</span></div>
+            <CaChip compact />
             <div className="netpill" title="This build runs in demo mode: launches, trades and vault actions are simulated in your browser."><span className="dotlive"></span>Demo</div>
             <button className="btn btn-primary btn-sm" id="connect" onClick={(e) => { e.stopPropagation(); setMenu(menu ? null : e.currentTarget.getBoundingClientRect()); }}>
               <Icon id="i-wallet" /><span>{addr ? shortA(addr) : 'Connect wallet'}</span>

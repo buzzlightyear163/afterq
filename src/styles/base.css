@@ -40,3 +40,23 @@ button{cursor:pointer}
 .btn-down:hover{transform:translateY(-1px);filter:brightness(1.05)}
 .btn .kbd{font-family:var(--mono);font-size:11px;opacity:.55;margin-left:2px}
 
+
+/* Contract address chip */
+.cachip{display:inline-flex;align-items:center;gap:0;margin-top:18px;height:40px;border-radius:12px;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px var(--ring-2);font-family:var(--mono, 'JetBrains Mono', monospace);font-size:12.5px;max-width:100%}
+.cachip-l{padding:0 12px;height:100%;display:flex;align-items:center;color:var(--fg-3);letter-spacing:.12em;font-size:11px;border-right:1px solid var(--ring-2)}
+.cachip-v{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;padding:0 12px;height:100%;color:var(--fg);min-width:0}
+.cachip-v:hover .cachip-cp{color:var(--fg)}
+.cachip-full{display:none;white-space:nowrap}
+.cachip-short{display:inline}
+.cachip-wide .cachip-full{display:inline}.cachip-wide .cachip-short{display:none}
+.cachip-cp{color:var(--fg-3);font-size:11px;letter-spacing:.04em;transition:color .15s}
+.cachip-cp.ok{color:#3fd68b}
+.cachip-buy{display:flex;align-items:center;gap:6px;height:100%;padding:0 14px;border-left:1px solid var(--ring-2);color:#3fd68b;font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:13px;letter-spacing:-.01em;white-space:nowrap}
+.cachip-buy:hover{background:rgba(63,214,139,.08);border-radius:0 12px 12px 0}
+.cachip-sm{margin:0;height:30px;border-radius:9px;font-size:11.5px}
+.cachip-sm .cachip-full{display:none}.cachip-sm .cachip-short{display:inline}
+.cachip-sm .cachip-l{padding:0 9px;font-size:10px}.cachip-sm .cachip-v{gap:9px;padding:0 9px}
+.cachip-sm .cachip-buy{padding:0 10px;font-size:12px}
+.cachip-sm .cachip-buy:hover{border-radius:0 9px 9px 0}
+@media (max-width:640px){.cachip-wide .cachip-full{display:none}.cachip-wide .cachip-short{display:inline}}
+@media (max-width:900px){.abar .cachip-sm{display:none}}

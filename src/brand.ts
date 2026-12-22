@@ -3,9 +3,12 @@ export const BRAND = {
   name: 'AFTERQ',
   word: 'AfterQ',
   ticker: '$AFTERQ',
-  x: 'AfterQ', // TODO(branding): bekräfta X-handle
-  xUrl: 'https://x.com/AfterQ',
-  site: 'afterq.fun', // TODO(branding): bekräfta domän
+  x: 'AfterQterminal',
+  xUrl: 'https://x.com/AfterQterminal',
+  site: 'afterq.fun',
+  /** Contract address of $AFTERQ (pump.fun). */
+  ca: 'tukp8gwbQYQLq3cWuF2URbjVeKcunSF4LWnNwsMpump',
+  buyUrl: 'https://pump.fun/coin/tukp8gwbQYQLq3cWuF2URbjVeKcunSF4LWnNwsMpump',
   appHost: 'app.afterq.fun',
   github: 'https://github.com/', // TODO(branding): egen repo-länk
   /** Example coin shown inside the mockups. */

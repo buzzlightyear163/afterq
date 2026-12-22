@@ -1,3 +1,4 @@
+import CaChip from '../../components/CaChip';
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { BRAND } from '../../brand';
@@ -56,6 +57,7 @@ export default function Hero() {
             <Link to="/app" className="btn btn-primary">Open app <Icon id="i-right" /></Link>
             <a href="#products" className="btn btn-ghost">Explore products</a>
           </div>
+          <CaChip />
           <div className="trust">
             <div>Execution<b>Solana</b></div>
             <div>Privacy<b>Zcash</b></div>

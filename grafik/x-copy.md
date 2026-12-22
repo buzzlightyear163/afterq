@@ -1,6 +1,6 @@
 # AFTERQ – X-kit
 
-Konto med X Premium. Domän: afterq.fun (kopplad). Profilbild: grafik/pfp.png (A). Banner: grafik/banner.png. Launch-bild: grafik/launch.png.
+Konto: @AfterQterminal (X Premium). Plattform: pump.fun. Domän: afterq.fun (kopplad). Profilbild: grafik/pfp.png (A). Banner: grafik/banner.png. Launch-bild: grafik/launch.png.
 
 ## Visningsnamn
 AFTERQ
@@ -36,12 +36,12 @@ The Q-Day Monitor and Decoder read real chain data today. Launch, Trade, Vault a
 Built for the day after Q-day.
 
 ## Svar 1 under launch-inlägget (83 tecken)
-CA: [CA]
+CA: tukp8gwbQYQLq3cWuF2URbjVeKcunSF4LWnNwsMpump
 
 This is the only AFTERQ contract.
 
 ## Efter launch 1 – första timmarna (214 tecken)
-CA: [CA]
+CA: tukp8gwbQYQLq3cWuF2URbjVeKcunSF4LWnNwsMpump
 
 AFTERQ: launch, vault and trade on Solana with keys a quantum computer can't forge. Falcon-512 vaults, Zcash Ghost entry, Bitcoin finality.
 
