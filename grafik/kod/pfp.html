@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><canvas id="c"></canvas>
+<script type="module">
+import { THREE, setup, materials, buildMark, keyLight, shadowCatcher, gradientTexture, glowTexture } from './mark3d.js';
+const q = new URLSearchParams(location.search);
+const v = q.get('v') || 'a';
+const W = +(q.get('s') || 1000), H = W;
+const { renderer, scene, camera } = setup(document.getElementById('c'), W, H, { fov: 24, exposure: v === 'c' ? 1.0 : 1.05 });
+
+const looks = {
+  // A: site look — white ceramic on near-black, tail glows green
+  a: { bg: gradientTexture([[0, '#2a2a2f'], [.55, '#141416'], [1, '#0b0b0c']], 1024, 1024, [.42, .36, .85]), style: 'ceramic', shadow: .55, glow: 'rgba(63,214,139,1)' },
+  // B: white ceramic on a bright electric violet
+  b: { bg: gradientTexture([[0, '#7b6bff'], [.5, '#4a33f2'], [1, '#2a14c4']], 1024, 1024, [.38, .3, .95]), style: 'ceramic', shadow: .38, glow: null },
+  // C: black obsidian on plain white
+  c: { bg: gradientTexture([[0, '#ffffff'], [.7, '#f6f6f7'], [1, '#ececef']], 1024, 1024, [.45, .4, .9]), style: 'obsidian', shadow: .22, glow: null },
+};
+const L = looks[v];
+scene.background = L.bg;
+const M = materials(L.style);
+let tailMat = null;
+if (L.glow) tailMat = new THREE.MeshPhysicalMaterial({ color: 0x1aa85c, emissive: 0x16b862, emissiveIntensity: .55, roughness: .3, clearcoat: 1, clearcoatRoughness: .06, toneMapped: false });
+const mark = buildMark(M, { tailMat });
+mark.rotation.set(-0.16, 0.24, 0);
+scene.add(mark);
+if (L.glow) {
+  const tail = mark.children.find(m => m.userData.kind === 'tail');
+  const gl = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshBasicMaterial({ map: glowTexture(L.glow), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .7, toneMapped: false }));
+  gl.position.set(tail.position.x + .6, tail.position.y - .6, -4.0); mark.add(gl);
+}
+keyLight(scene, { intensity: v === 'c' ? 1.6 : 2.0 });
+scene.add(new THREE.AmbientLight(0xffffff, v === 'c' ? .25 : .15));
+const sc = shadowCatcher(scene, -4.2, L.shadow);
+sc.rotation.copy(mark.rotation);
+camera.position.set(0, 0, 118);
+camera.lookAt(0, -0.2, 0);
+renderer.render(scene, camera);
+window.done = true;
+</script></body></html>

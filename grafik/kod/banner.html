@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css">
+<style>
+.frame{width:1500px;height:500px;background:radial-gradient(ellipse 60% 120% at 78% 30%,#1f1f24 0%,#141416 45%,#0e0e10 100%)}
+#c{position:absolute;inset:0;width:1500px;height:500px}
+.txt{position:absolute;left:72px;top:64px}
+.txt .h{font-size:66px;margin-top:22px}
+.txt .sub{margin-top:24px;font-size:15px;color:rgba(255,255,255,.55);letter-spacing:.01em}
+.lab{position:absolute;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.lab .kick{font-size:11.5px}
+.lab b{display:block;margin-top:6px;font-weight:500;font-size:18px;letter-spacing:-.01em;color:#fff}
+svg.links{position:absolute;inset:0}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div class="frame" id="f">
+  <div class="grid"></div>
+  <svg class="links" id="links" width="1500" height="500"></svg>
+  <canvas id="c"></canvas>
+  <div class="txt">
+    <div class="kick">AFTERQ&nbsp;&nbsp;·&nbsp;&nbsp;Post-quantum terminal on Solana</div>
+    <div class="h">Built for the day<br><span class="grad">after Q-day.</span></div>
+    <div class="sub mono">Ed25519 + Falcon-512 on every vault</div>
+  </div>
+  <div id="labs"></div>
+  <div class="noise"></div>
+</div>
+<script type="module">
+import { makeCoin, stage, THREE } from './coins.js';
+await document.fonts.ready;
+const W = 1500, H = 500;
+const { renderer, scene, camera } = stage(document.getElementById('c'), W, H, { fov: 22, exposure: .95 });
+camera.position.set(0, 0, 200); camera.lookAt(0, 0, 0);
+const spec = [
+  ['sol', 12, 4, 13, [0.16, -0.55, 0.05], 'Execution', 'Solana'],
+  ['zec', 49, 9, 13, [0.10, -0.40, -0.06], 'Privacy', 'Zcash'],
+  ['btc', 86, 3, 13, [0.18, -0.30, 0.04], 'Finality', 'Bitcoin'],
+];
+const pts = [];
+for (const [k, x, y, r, rot, a, b] of spec) {
+  const c = await makeCoin(k, { r, h: 2.6 });
+  c.position.set(x, y, 0); c.rotation.set(...rot); scene.add(c);
+  const p = new THREE.Vector3(x, y, 0).project(camera);
+  const sx = (p.x + 1) / 2 * W, sy = (1 - p.y) / 2 * H;
+  pts.push([sx, sy]);
+  const d = document.createElement('div'); d.className = 'lab';
+  d.style.left = sx + 'px'; d.style.top = (sy + r * 6.43 + 26) + 'px';
+  d.innerHTML = `<div class="kick">${a}</div><b>${b}</b>`;
+  document.getElementById('labs').appendChild(d);
+}
+const catcher = new THREE.Mesh(new THREE.PlaneGeometry(600, 300), new THREE.ShadowMaterial({ opacity: .34 }));
+catcher.position.z = -16; catcher.receiveShadow = true; scene.add(catcher);
+// pipeline line through the coin centres
+const svg = document.getElementById('links');
+const [a, b, c] = pts;
+svg.innerHTML = `<defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff" stop-opacity=".28"/><stop offset=".8" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<path d="M ${a[0] - 170} ${a[1] + 40} C ${a[0] - 80} ${a[1] + 20}, ${a[0] - 40} ${a[1]}, ${a[0]} ${a[1]} S ${b[0] - 60} ${b[1]}, ${b[0]} ${b[1]} S ${c[0] - 60} ${c[1]}, ${c[0]} ${c[1]} S ${c[0] + 130} ${c[1] - 30}, ${c[0] + 200} ${c[1] - 40}" fill="none" stroke="url(#lg)" stroke-width="1.2" stroke-dasharray="3 6"/>`;
+renderer.render(scene, camera);
+window.done = true;
+</script></body></html>
