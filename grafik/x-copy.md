@@ -47,14 +47,14 @@ AFTERQ: launch, vault and trade on Solana with keys a quantum computer can't for
 
 afterq.fun
 
-## Efter launch 2 – dag 1–2, vaultet (577 tecken, bifoga skärmdump av /app/vault)
+## Efter launch 2 – dag 1–2, vaultet (564 tecken, bifoga skärmdump av /app/vault)
 Your wallet signs with Ed25519. A large enough quantum computer forges that signature, and your funds move without you.
 
 An AFTERQ vault asks for two: Ed25519 for today, Falcon-512 for after Q-day. Forge one and nothing moves.
 
 How it works:
 → The Falcon-512 key sits behind your passkey, not in a seed phrase
-→ Deposits and withdrawals need both signatures
+→ Withdrawals need both signatures
 → Turn on PQ-only mode and Ed25519 alone can no longer move anything
 → The exposure scan shows what a quantum computer could reach in your wallet
 
