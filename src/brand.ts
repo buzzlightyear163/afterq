@@ -2,14 +2,14 @@
 export const BRAND = {
   name: 'AFTERQ',
   word: 'AfterQ',
-  ticker: '$AFTERQ',
+  ticker: '$AFTERQT',
   x: 'AfterQterminal',
   xUrl: 'https://x.com/AfterQterminal',
-  site: 'afterq.fun',
-  /** Contract address of $AFTERQ (pump.fun). */
-  ca: 'tukp8gwbQYQLq3cWuF2URbjVeKcunSF4LWnNwsMpump',
-  buyUrl: 'https://pump.fun/coin/tukp8gwbQYQLq3cWuF2URbjVeKcunSF4LWnNwsMpump',
-  appHost: 'app.afterq.fun',
+  site: 'afterqterminal.fun',
+  /** Contract address of $AFTERQT. */
+  ca: 'AsVKP1mwNa9YJ7xwmzfkXWLQ27LN1RxZdAYWRkWyT1PV',
+  buyUrl: 'https://jup.ag/swap/SOL-AsVKP1mwNa9YJ7xwmzfkXWLQ27LN1RxZdAYWRkWyT1PV',
+  appHost: 'afterqterminal.fun/app',
   github: 'https://github.com/', // TODO(branding): egen repo-länk
   /** Example coin shown inside the mockups. */
   demoCoin: 'VOID',

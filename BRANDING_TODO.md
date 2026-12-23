@@ -4,7 +4,7 @@ Allt varumärkesrelaterat ligger i `src/brand.ts`. Ändra där så slår det ige
 
 ## Behöver bekräftas / bytas
 - [ ] **X-handle**: placeholder `@AfterQ` (`BRAND.x`, `BRAND.xUrl`). Byt till riktigt konto.
-- [ ] **Domän**: placeholder `afterq.fun` / `app.afterq.fun` (`BRAND.site`, `BRAND.appHost`). Används i Terms/Privacy i docs.
+- [x] **Domän**: afterqterminal.fun (afterq.fun skickas vidare dit via vercel.json).
 - [ ] **GitHub-länk**: placeholder `https://github.com/` (`BRAND.github`). Visas i footer och docs Quickstart.
 - [ ] **Logga**: pixel-"Q" (ring av 8 rutor + svans) i `src/components/Sprite.tsx` (`#i-mark`) och `public/favicon.svg`. Egen kodad, ingen bild.
 - [ ] **Pfp / banner för X**: inte gjorda i det här bygget.

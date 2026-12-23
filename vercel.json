@@ -4,5 +4,29 @@
       "source": "/((?!assets/|api/|favicon|og\\.png).*)",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "afterq.fun"
+        }
+      ],
+      "destination": "https://afterqterminal.fun/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.afterq.fun"
+        }
+      ],
+      "destination": "https://afterqterminal.fun/$1",
+      "permanent": true
+    }
   ]
 }

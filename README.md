@@ -1,6 +1,6 @@
 # AFTERQ
 
-Lokal klon av **https://usedarkpool.com/** (landning, docs och appen på app.usedarkpool.com), ombyggd i Vite + React + TypeScript och ommärkt till **AFTERQ ($AFTERQ)**. Samma funktion och narrativ: *Solanas första post-quantum terminal*. Exekvering på Solana, privacy via Zcash och finality på Bitcoin.
+Lokal klon av **https://usedarkpool.com/** (landning, docs och appen på app.usedarkpool.com), ombyggd i Vite + React + TypeScript och ommärkt till **AFTERQ ($AFTERQT)**. Samma funktion och narrativ: *Solanas första post-quantum terminal*. Exekvering på Solana, privacy via Zcash och finality på Bitcoin.
 
 ## Starta
 

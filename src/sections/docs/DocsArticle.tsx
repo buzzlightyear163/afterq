@@ -694,7 +694,7 @@ export default function DocsArticle() {
       <section className="dsec" id="d-terms">
         <div className="eyebrow2"><i></i>Legal</div>
         <h2>Terms of Service</h2>
-        <p>Last updated 21 December 2026. These terms apply to afterq.fun and app.afterq.fun. Using either means you accept them; if you don't, please don't use the site.</p>
+        <p>Last updated 21 December 2026. These terms apply to afterqterminal.fun and afterq.fun. Using either means you accept them; if you don't, please don't use the site.</p>
         <h3 id="terms-what">What AFTERQ is</h3>
         <p>AFTERQ is an interface to programs on the Solana blockchain. You connect your own wallet and approve every transaction yourself. We never hold your funds or keys, and once the network confirms a transaction we can't reverse, cancel or refund it.</p>
         <h3 id="terms-you">Your responsibilities</h3>
